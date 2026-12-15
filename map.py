@@ -4,6 +4,6 @@ increase=map(lambda x: x+5,scores)
 print(list(increase))
 
 #squares of the list element
- value=[1,2,4,3]
+value=[1,2,4,3]
 num=map(lambda x: x**2,value)
-prit(list(num))
+print(list(num))
