@@ -1,0 +1,10 @@
+fruits={
+    "name":"apple",
+    "price":120,
+    "number":10,
+}
+print(fruits)
+fruits["number"]=12
+print(fruits["number"])
+fruits["color"]="red"
+print(fruits)
